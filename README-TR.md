@@ -39,7 +39,6 @@
 
 ## <a id="demo"></a> 📷 Demo
 
-- [https://minecraft-enchant-order.xkintaro.com](https://minecraft-enchant-order.xkintaro.com)
 - [https://xkintaro-minecraft-enchant-order.vercel.app](https://xkintaro-minecraft-enchant-order.vercel.app)
 
 ## <a id="info"></a> 📌 Bilgilendirme
