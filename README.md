@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/minecraft-anime.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -29,6 +29,7 @@
     <a href="#features">Features</a> •
     <a href="#tech">Tech</a> •
     <a href="#setup">Setup</a> •
+    <a href="#gallery">Gallery</a> •
     <a href="#license">License</a>
   </p>
 
@@ -61,7 +62,12 @@ The result lists what goes into each anvil slot, what comes out, and how many le
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`Next.js` · `TypeScript` · `Tailwind CSS` · `next-intl` · `next-themes` · `Lucide React`
+- `Next.js`: app framework and routing
+- `TypeScript`: type safe code
+- `Tailwind CSS`: styling
+- `next-intl`: translations in 10 languages
+- `next-themes`: light and dark theme switching
+- `Lucide React`: icons
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -92,6 +98,14 @@ The result lists what goes into each anvil slot, what comes out, and how many le
 
 Open the app at [http://localhost:3000](http://localhost:3000).
 
+## <a id="gallery"></a> 🖼️ Gallery
+
+<img src="readme-assets/gallery/01.jpg" width="100%" />
+
+<img src="readme-assets/gallery/02.jpg" width="100%" />
+
+<img src="readme-assets/gallery/03.jpg" width="100%" />
+
 ## <a id="license"></a> 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
@@ -99,5 +113,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

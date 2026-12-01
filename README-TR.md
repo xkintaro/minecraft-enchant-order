@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/minecraft-anime.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -29,6 +29,7 @@
     <a href="#features">Özellikler</a> •
     <a href="#tech">Teknolojiler</a> •
     <a href="#setup">Kurulum</a> •
+    <a href="#gallery">Galeri</a> •
     <a href="#license">Lisans</a>
   </p>
 
@@ -61,7 +62,12 @@ Sonuç, her adımda örsün iki yuvasına ne koyacağınızı, işlemden ne çı
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`Next.js` · `TypeScript` · `Tailwind CSS` · `next-intl` · `next-themes` · `Lucide React`
+- `Next.js`: uygulama çatısı ve yönlendirme
+- `TypeScript`: tür güvenli kod
+- `Tailwind CSS`: stil
+- `next-intl`: 10 dilde çeviri
+- `next-themes`: açık ve koyu tema geçişi
+- `Lucide React`: simgeler
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -92,6 +98,14 @@ Sonuç, her adımda örsün iki yuvasına ne koyacağınızı, işlemden ne çı
 
 Uygulamayı şu adreste açın: [http://localhost:3000](http://localhost:3000).
 
+## <a id="gallery"></a> 🖼️ Galeri
+
+<img src="readme-assets/gallery/01.jpg" width="100%" />
+
+<img src="readme-assets/gallery/02.jpg" width="100%" />
+
+<img src="readme-assets/gallery/03.jpg" width="100%" />
+
 ## <a id="license"></a> 📄 Lisans
 
 Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakabilirsiniz.
@@ -99,5 +113,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
