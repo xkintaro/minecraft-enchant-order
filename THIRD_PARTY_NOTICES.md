@@ -1,8 +1,8 @@
 # Third-party sources
 
 - Enchantment calculation logic is adapted from [iamcal/enchant-order](https://github.com/iamcal/enchant-order), MIT license, copyright Cal Henderson and contributors.
-- `src/components/ui/` contains shadcn/ui components sourced from the Aether demo (`xkintaro/aether`, `demo/components/ui/`). Import paths are adapted to this project's `cn` utility. shadcn/ui is MIT licensed, copyright shadcn. Aether is MIT licensed.
-- Theme styles and fonts are consumed through `@xkintaro/aether-theme`. Font licenses are included in their respective `@fontsource-variable` packages.
+- `src/components/ui/` contains shadcn/ui components sourced from the kinui demo (`xkintaro/kinui`, formerly Aether, `apps/demo/components/ui/`). Import paths are adapted to this project's `cn` utility. shadcn/ui is MIT licensed, copyright shadcn. kinui is MIT licensed.
+- Theme styles and fonts are consumed through `@kinui/tailwind` (`xkintaro/kinui`), MIT licensed. Font licenses are included in their respective `@fontsource-variable` packages.
 - Localized Minecraft item and enchantment names are extracted from Mojang's Minecraft Java 26.3 language assets. Generic equipment names and English terminology use the original project's `languages/` dictionaries. `scripts/sync-game-translations.mjs` documents the source URLs and mapping; it does not redistribute full game language files.
 
 ## shadcn/ui — MIT License

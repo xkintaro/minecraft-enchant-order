@@ -1,15 +1,10 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
-@import '@xkintaro/aether-theme';
+@import '@kinui/tailwind';
 
 @layer base {
   body {
-    @apply bg-background text-foreground font-sans;
     font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
-  }
-
-  * {
-    @apply border-border outline-ring/50;
   }
 
   button,
